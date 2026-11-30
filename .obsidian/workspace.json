@@ -11,6 +11,7 @@
             "id": "72e574a261568a8d",
             "type": "leaf",
             "state": {
+<<<<<<< HEAD
               "type": "markdown",
               "state": {
                 "file": "30 KNOWLEDGE/Flutter/Create_your_upload_keystore.md",
@@ -19,6 +20,16 @@
               },
               "icon": "lucide-file",
               "title": "Create_your_upload_keystore"
+=======
+              "type": "split-diff-view",
+              "state": {
+                "aFile": ".obsidian/appearance.json",
+                "bFile": ".obsidian/appearance.json",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: appearance.json  (Working Tree)"
+>>>>>>> origin/main
             }
           }
         ]
@@ -79,7 +90,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -171,7 +183,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "81865db5fd18fb51",
+=======
+            "id": "e998261f07b9884b",
+>>>>>>> origin/main
             "type": "leaf",
             "state": {
               "type": "git-view",
