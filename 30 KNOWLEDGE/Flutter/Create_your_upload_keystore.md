@@ -4,9 +4,8 @@
 
 In PowerShell, run:
 ```bash
-keytool -genkeypair -v -keystore "$env:USERPROFILE\upload-keystore.jks" -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+keytool -genkeypair -v -keystore "%USERPROFILE%\nagaland-scanner-upload-keystore.jks" -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias kemjet-ilp-scanner-app
 ```
-Answer the prompts and keep the passwords safe. If asked for the key password, pressing Enter uses the keystore password. Verify the key was created:
 
 
 ```bash
